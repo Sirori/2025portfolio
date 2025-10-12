@@ -1,10 +1,11 @@
-import Image from "next/image";
+// import Image from "next/image";
+import classes from "./Header.module.scss"
 
 const Header = () => {
   return (
-    <header>
+    <header className={classes.header}>
       <div>
-        <Image src="/layout/logo.svg" alt={"홈"} />
+        <img src="/layout/logo.svg" alt={"홈"} />
       </div>
     </header>
   );
